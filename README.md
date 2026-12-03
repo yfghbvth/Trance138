@@ -13,7 +13,7 @@ The music (kick drum, offbeat bass, hi-hats, and Am–F–C–G synth stabs) is 
 6. Signing → select your Team (a free Apple ID works fine); run the app on an iPhone. Note: Audio will only play on a physical device.
 
 ## Controls
-Tap the lanes (supports multitouch) · use keyboard keys D, F, J, and K · Spacebar to pause.
+Tap the lanes (supports multitouch)
 
 ## Structure
 App/ — entry point, DI, scenePhase
