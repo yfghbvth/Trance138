@@ -1,4 +1,4 @@
-# 138 — Trance Rhythm Tapper (SwiftUI)
+# Trance138 — Trance Rhythm Tapper (SwiftUI)
 
 A casual rhythm game: notes fall along 4 lanes; tap in time to the beat at 138 BPM.
 The music (kick drum, offbeat bass, hi-hats, and Am–F–C–G synth stabs) is synthesized at runtime.
