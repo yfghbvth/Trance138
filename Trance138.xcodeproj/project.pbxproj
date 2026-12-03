@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		623D758730C1C45000BC56AD /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 623D758630C1C45000BC56AD /* GRDB */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		623D757730C1C2A700BC56AD /* Trance138.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Trance138.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				623D758730C1C45000BC56AD /* GRDB in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = Trance138;
 			packageProductDependencies = (
+				623D758630C1C45000BC56AD /* GRDB */,
 			);
 			productName = Trance138;
 			productReference = 623D757730C1C2A700BC56AD /* Trance138.app */;
@@ -91,9 +97,13 @@
 			knownRegions = (
 				en,
 				Base,
+				ru,
 			);
 			mainGroup = 623D756E30C1C2A700BC56AD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				623D758530C1C45000BC56AD /* XCRemoteSwiftPackageReference "GRDB" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 623D757830C1C2A700BC56AD /* Products */;
 			projectDirPath = "";
@@ -332,6 +342,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		623D758530C1C45000BC56AD /* XCRemoteSwiftPackageReference "GRDB" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift";
+			requirement = {
+				kind = exactVersion;
+				version = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		623D758630C1C45000BC56AD /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 623D758530C1C45000BC56AD /* XCRemoteSwiftPackageReference "GRDB" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 623D756F30C1C2A700BC56AD /* Project object */;
 }
